@@ -1,0 +1,44 @@
+**Date**: 09/17/27
+#Sigil #UnderSigil
+
+---
+- After reuniting with [[Salem]], the party heads over to The Bones of the Night to meet with Lothar, the Bone Collector 
+	- Old-ass wizard-ass guy who has unnaturally extended his life-span.
+	- He has a stone golem-looking servant named Maxcilla 
+	- Salem rejects his offer of tea, and Lothar *immediately* takes a disliking to him
+	- Lothar says he has an interest in the Kuthonics (worshippers of Zohn-Kuthon) ever since they were forced underground
+		- They believe in spreading pain and misery... which is not ideal for like the whole concept of civilization
+		- Says that Sigil is usually pretty tolerant of the freaks. So it's strange that they hid themselves away in Under-Sigil
+		- Has an offer: **a Kuthonic skull in exchange for assistance in navigating Under-Sigil**.
+			- He wants to know their secrets. And wants a skull from someone who knows why they moved underground
+			- A Kuthonic might be completely willing to let themselves be de-skulled in the pursuit of pain and misery
+			- Salem tentatively agrees to this offer and shakes on it
+	- Asked him about the time fuckery that has been going on within the last few months
+		- Lothar says that some of his skulls have been giving him conflicting stories
+		- Wants to discuss this further after we fulfill the deal
+	- At least confirms that he doesn't actively... speeds up the process of retrieving skulls. He's patient and can wait for them to die naturally
+- We head into a hole Lothar just has to the sewers next to his tower
+	- We come across a troll that has wandered a long way from his natural habitat. From the way he's stumbling around, [[Twoflower]] gets the vibe that this troll is being controlled by the cranium rats
+	- There must be a large host of them to control something that large
+	- The troll says: "Either give offering or be banished." (wants magical item to help increase the cranium rats' psychic powers)
+	- This is clearly a job for [[Vodahmin|Vodahmin the Rat Slayer]] 
+		- We kill all the rats, and free the troll from his trance.
+		- As thanks, he shows us the vortex that leads to Nowhere, a city in Under-Sigil
+- We have no idea where to go, so we decide to just follow the troll and see what he's up to
+	- We meet a frog guy? He gives us directions to a local bar that may have... cake?
+- We end up at the Coterie of Cakes, which appears to be a bakery
+	- The bakery seems like a front for the fucking mafia? We're subtly pressured into buying a cake: Beastland Surprise, which is filled with insects
+		- It's set for pickup 7 days from now
+	- The shopkeeper (named Decadence) says that some good places to check out for info:
+		- Bar: Fractured Fractal
+		- A place to go find information: Denier's Den
+- We decide to head to the Denier's Den
+	- When we ask around for it, people seem to seem sorry for us?
+	- When we enter, the place feels like a retirement home. People with glassy 1000-yard stares who seem like they've reached the end of their rope
+		- Seems to be a place where people who have had their minds broken go to seek comfort. They magically lobotomize the people there to give them some peace.
+	- When directly inquiring about the Kuthonics, a man says that they once held him prisoner.  Seems traumatized by it. Says they are holed up at Old Beast's Lair. He was pulled through a crack in the wall.
+	- As we leave, the proprieter tells us to kill one of the Kuthonics for him
+- We buy some canoes and try to find that crack in the wall
+	- We find that crack and have a Kuthonic pointing a crossbow at us
+	- Salem says we're a group of Shalinites who want to discuss the omen with them, and the man lets us through
+	- As the man departs, he says, "The Agonizer will be told."

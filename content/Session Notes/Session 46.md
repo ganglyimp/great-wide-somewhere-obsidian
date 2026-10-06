@@ -14,12 +14,12 @@
 		- [[Vodahmin]] turns out to be amazing at glassblowing
 	- Salem does some embroidery, and accidentally weaves some prophecies 
 		- Motifs of thorns and birds, and a dark figure in armor with specks of green on their plate. Some theme of duality.
-		- [[Sister Sienne]] says it's likely Shalin's brother (Zohn-Kathon), a god of pain and death. Their duality may be connected to what happened to Salem. She suggests maybe getting into contact with him. 
-- Decide to try to track down the cult of Zohn-Kathon
-	- Vodahmin theorizes that Salem's alternative reality self may have been a practitioner of Zohn-Kathon
+		- [[Sister Sienne]] says it's likely Shalin's brother (Zohn-Kuthon), a god of pain and death. Their duality may be connected to what happened to Salem. She suggests maybe getting into contact with him. 
+- Decide to try to track down the cult of Zohn-Kuthon
+	- Vodahmin theorizes that Salem's alternative reality self may have been a practitioner of Zohn-Kuthon
 - Start off by heading to the Gatehouse. This place is just depressing af
 	- Run into Tal, the half-ogre (from back at the party at [[Erudyne Vaughn]]'s manor), who introduces us to Dr. Nyx
-	- Inquire about the worshippers of Zohn-Kathon. Said they usually hang out in the Under-Sigil. 
+	- Inquire about the worshippers of Zohn-Kuthon. Said they usually hang out in the Under-Sigil. 
 		- Hidden entrances by The Flame Pit and The Bones of the Night
 		- Could try going through the Ditch, but would have to contend with the Ditch Beast
 		- Says speak to Lothar the Old at the Bones, say that Dr. Nyx sent us
