@@ -24,4 +24,4 @@
 		- We kill Providence, take the skull, free the prisoners, and get the fuck outta there
 		- Very poetically, Salem lands the killing blow in an act of mutually assured destruction
 - We take a boat and return back to Nowhere. The prisoners thank us and return back to where ever their homes are.
-- Now that the leader of the Kuthonics is dead, we can inform the people at Liar's ???
+- Now that the leader of the Kuthonics is dead, we can inform the people at Denier's Den

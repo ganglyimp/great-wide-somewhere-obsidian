@@ -23,3 +23,9 @@
 - When trying to commune with his goddess, Shalin, makes a prophetic(?) embroidery (Source: [[Session 46]])
 	-  Motifs of thorns and birds, and a dark figure in armor with specks of green on their plate. Some theme of duality.
 	- Sister Sienne says it's likely Shalin's brother (Zohn-Kathon), a god of pain and death. Their duality may be connected to what happened to Salem. She suggests maybe getting into contact with him
+- Salem makes contact with a group of Kuthonics in Undersigil. The leader of that offshoot, The Tormenter tells him that "[Zohn-Kuthon] misses you." (source: [[Session 49]])
+	- Salem takes part in a ritual where he receives a vision from Zohn-Kuthon. It seems there may be a reality where he was a Kuthonic practitioner. 
+	- The Tormenter said that the Kuthonics were driven underground after their late leader received a warning from Zohn-Kuthon. He says that their continued presence in Sigil would be a transgression against the Lady of Pain. And that they will soon be greeted by one of the "Eternal Flower", with whom they must share all that they know.
+- With the help of [[Lothar]], we are able to communicate with the head of the dead Kuthonic leader (source: [[Session 50]])
+	- The skull says that he received a vision that great change has been brought about in the Planescape. Some coalition wants to end suffering itself.
+	- This coalition is fueled by **grief, pride, duty, and guilt**. (this line is repeated multiple times, so like probably important)

@@ -2,7 +2,7 @@
 #Sigil #UnderSigil
 
 ---
-- After reuniting with [[Salem]], the party heads over to The Bones of the Night to meet with Lothar, the Bone Collector 
+- After reuniting with [[Salem]], the party heads over to The Bones of the Night to meet with [[Lothar]], the Bone Collector 
 	- Old-ass wizard-ass guy who has unnaturally extended his life-span.
 	- He has a stone golem-looking servant named Maxcilla 
 	- Salem rejects his offer of tea, and Lothar *immediately* takes a disliking to him

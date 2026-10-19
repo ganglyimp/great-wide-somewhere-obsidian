@@ -9,7 +9,7 @@
 	- [[Salem]] takes out the haunted tapestry he made and displays how it gives him that flesh glimmer
 	- Motz gives us a few suggestions of leads:
 		- Suggests that Salem gets in contact with his goddess, Shalin, to help make sense of his two diverging versions
-		- Alternatively, track down that Khrusaor/Krii Se Ov guy
+		- Alternatively, track down that [[Khrusaor or Krii Se Ov]] guy
 		- Said he's been getting messages from [[Y’tash Barkborn|Y'tash]], who believes that another assault on [[Roothold]] is inevitable and requested aid from the Five Flowers
 		- There's also a settlement in the Plane of Air, a floating nest of metal, which is also worth taking a look into
 			- Mentions that he sent one of his assistants to Axis (a city in Mechanis) there to investigate, but hasn't heard back from them in a while.
