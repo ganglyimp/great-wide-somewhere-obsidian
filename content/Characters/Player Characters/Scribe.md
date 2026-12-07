@@ -23,3 +23,5 @@ aliases:
 - When drinking some Holley Volley, she receives a vivid hallucination of pillaging what seems to be her former village. She remembers striking down an older woman who feels familiar to her. (Source: [[Session 13]])
 - When we rest at Neverwinter, Scribe is assaulted by a vision of the Scribes assaulting a city of gold. An imposing figure glances at her before she wakes up. (Source: [[Session 36]])
 	- It's concluded that this is likely a message from Ragathiel
+- Nira was a mother-like figure to her and is also the General of the Scribes
+	- Scribe very much wants to lop her head off

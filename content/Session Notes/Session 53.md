@@ -1,0 +1,57 @@
+**Date**: 12/06/2026
+#Mechanus
+
+---
+- We're outside the walls of Axis, but it's strangely deserted outside
+	- [[Vodahmin]] scales the wall to take a peek on the other side.
+	- Streets look abandoned. Center has a large statue of Primus + a temple. Looks like a lot of sand is covering the cobbled streets near the walls.
+	- There's not even anybody manning the turrets along the walls, which is odd if the city is currently being occupied by an invading force
+	- [[Zaricon]] says that Axis needs people to man it to manage the "clockwork of the multiverse". So this might be related to the chicanery of the Fab Four
+- Zaricon + Vodahmin open the gates to the city and we head in
+- There's weird pile of sands in random places. It's stringy? Like it falls down in a perfectly straight line, very much not sand-like.
+	- Zaricon identifies it as Axiomite, which is the material that the residents of Axomites are made of
+	- So these "sand" piles are just pile of gore. These people were unmade.
+	- This isn't something easy to do. Only someone like the god Primus would be able to unmake the Axomites to this level
+- There's a troop of soldiers exiting the center temple—a group of Scribes
+	- They tell us that Primus himself has ordained them to take control of the city, and that the city is closed to all outsiders
+	- This escalates to a fight, which we easily win
+- After the fight, we here a rumbling coming from somewhere in the city
+	- Coming from the temple. The door has opened up, almost like an invitation (or a trap). We take the elevator down underneath Axis
+- We enter a large room with a large, strange machine in the center, similar to the statue of Primus we saw up above. I think it's just Primus. Just straight up.
+	- See a helmeted knight with golden hair wearing armor with draconic motifs. It's [[Chrysaor]]
+		- Prefers Chrusaor
+		- Also says that the name [[Twoflower]] sounds familiar to him
+		- Looks at [[Vodahmin]] and recognizes him immediately. Says "you've been tracking me ever since our faithful meeting". He has serious beef with him and like... wants revenge? Wants to show him "how much he's changed"???
+			- Vodahmin has amnesia and just has no idea what's going on
+		- Says Vodahmin ruined his chance at ascension. And like, now he wants a rematch.
+- And then Chrusaor transforms into a gold/red dragon.
+	- Yeah we can't handle that, so Vodahmin talks him down
+	- Also Chrusaor confirms that they know [[Pentamerous|Penty]], who called [[Twoflower]] "the mistake"
+	- Seems like Chrusaor needs to tend the flames of Primus to prevent the god from waking him
+		- Twoflower recognizes a weird tri-pod device that the blacksmith ([[Hyrayr]] from [[Session 37]]) from the fire saves was working on.
+	- Wants to rewrite the timelines to like... erase Vodahmin specifically from reality and get more recognition or whatever. 
+		- In the meantime, he returns to tend to Primus. It seems that whatever he's doing requires a lot of concentration. Like he's harvesting this god's essence.
+		- Zaricon says we absolutely should dust this guy (but we don't bc he's too scary rn)
+- Seems like the Fab Four likely is a person that has a connection to each of us
+	- Chrysaor (Vodahmin) wants to ascend to godhood
+	- The General of the Scribes (Mitra) probably wants to rewrite who Regathiel is
+	- *Potentially* Penty(?) (Twoflower). But no idea what they would want. They're just aligned with a lot of evil dudes.
+	- No idea who Salem's connected antagonist is at this point
+- When searching around the city, we spot a half-elven woman on top of a two-story building. When we get closer, it appears that she is frozen in time.
+	- We decide to see if bringing out of these people outside the city walls would break this curse on them
+	- Try to bring out one of the Three Pillars of Axis, who are like the administrators of this city. Figure they could at least help figure out what to do about all this bullshit. Organize some kind of response
+- We carry out the Pillar of Administration outside the city walls
+	- As soon as we carry them out, they begin to stir and regain consciousness
+	- And the city gates start to close behind us. And now there seems to be a magic barrier around it blocking our re-entry
+	- We then proceed to tell this guy the whole deal about the dimensional fuckery
+	- Decide to head towards the Fortress of Discipline and Enlightenment to speak to the [[Fraternity of Order]], since they are the closest
+- So here are our priorities
+	- Head to Arcadia and establish diplomatic relations there
+	- Find [[Pentamerous|Penty]] and see if we can question them
+	- Head to Glaorion to find a lead on [[Salem]]'s maker, who might be related to the Fab Four
+- Vodahmin wants to head to Mount Celestia to try to regain his memories
+	- The Pillar of Admin agrees that Vodahmin should be going to Mount Celestia in their stead
+	- Admin says that Vodahmin can make contact with the god Bahamet
+- While we rest, Vodahmin has a memory dream
+	- Remembers vaguely being at Mount Celestia. Being a red dragon, which is a bit odd for being at Mount Celestia. Fields engulfed in flame. The usuz.
+- The wizards at the Fraternity teleport us to Mount Celestia

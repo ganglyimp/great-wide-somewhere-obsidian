@@ -3,7 +3,7 @@
 
 ---
 
-- Continuation of the [[Khrusaor or Krii Se Ov]]  convo (in private)
+- Continuation of the [[Chrysaor]]  convo (in private)
 	- Extraplanar being. Not really sure where he came from. The Vizier would know more, but it’s difficult to get ahold of him
 	- Remembers a story about a Efreeti who got banished from the city for like… granting a wish…? I forgor
 		- [[Scribe]] actually knows this guy. His name’s [[Saad Shafaquat]]. She helped smuggle him into Sigil and he owes her an IOU. 

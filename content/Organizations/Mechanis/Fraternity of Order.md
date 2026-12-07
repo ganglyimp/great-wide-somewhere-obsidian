@@ -1,0 +1,4 @@
+- Headquartered in Automata (gate city of Mechanus)
+-  Enforcement for the natural law of the universe. Group of mortals dedicated to the cosmic order.
+- Not necessarily aligned with Order. Just dedicated to it.
+- During [[Avatus Vitaron|Avatus]]'s spiritual reprogramming trip, he decides he very much vibes with this group and decides to join them as an initiate

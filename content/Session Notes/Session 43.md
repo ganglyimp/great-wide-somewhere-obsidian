@@ -5,11 +5,11 @@
 - [[Scribe]] has rejoined the party, now cured from her stomach ailments. We spend a bit of time catching her up to all that has transpired.
 - Head over to [[Motz Potluck]]'s office to follow up on all the new information we found out connected to the timeline fuckery
 	- He feels that this is still connected to the cross-contamination of the planes
-	- [[Vodahmin]] says he suspects that [[Khrusaor or Krii Se Ov]] guy to be the origin of all the timeline fuckery
+	- [[Vodahmin]] says he suspects that [[Chrysaor]] guy to be the origin of all the timeline fuckery
 	- [[Salem]] takes out the haunted tapestry he made and displays how it gives him that flesh glimmer
 	- Motz gives us a few suggestions of leads:
 		- Suggests that Salem gets in contact with his goddess, Shalin, to help make sense of his two diverging versions
-		- Alternatively, track down that [[Khrusaor or Krii Se Ov]] guy
+		- Alternatively, track down that [[Chrysaor]] guy
 		- Said he's been getting messages from [[Y’tash Barkborn|Y'tash]], who believes that another assault on [[Roothold]] is inevitable and requested aid from the Five Flowers
 		- There's also a settlement in the Plane of Air, a floating nest of metal, which is also worth taking a look into
 			- Mentions that he sent one of his assistants to Axis (a city in Mechanis) there to investigate, but hasn't heard back from them in a while.

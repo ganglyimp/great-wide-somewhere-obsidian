@@ -18,10 +18,11 @@
 			- The being is fueled by **grief, pride, duty, and guilt**. Wants to unravel all of existence. 
 		- Asks, "Why were you sent underneath Sigil? Why not share it with others?"
 			- Zohn-Kuthon had overreached. The Lady of Pain would not allow a god to intervene so directly. If he fled anywhere else, the message would be lost forever. 
+			- Maybe the Lady knows more about what's actually going on here?
 		- Asks, "What happened after you fled for Undersigil?"
 			- Found the den of a great beast, slew it, and made it their home. He then sacrificed himself to Zohn-Kuthon. His message would persist "through the light of the rainbow."
 		- Asks, "What do you know of this coalition?"
 			- They are motivated by their failures to transpose their vision onto the world. They have used great magics to pry apart the Planescape. They'll seek out sources of powers. They plan to crack reality open.
-		- Asks, "What do you know of [[Khrusaor or Krii Se Ov]]?"
+		- Asks, "What do you know of [[Chrysaor]]?"
 			- Don't know of either of those names.
 	- Lothar is intrigued about this mystery about this group trying to tear apart the Planescape, and we direct him to speak to [[Motz Potluck]]

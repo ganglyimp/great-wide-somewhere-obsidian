@@ -1,0 +1,55 @@
+**Date**: 11/08/2026
+#Mechanus
+
+---
+- We're onboard a spelljammer (wow full circle) in the Outlands, and get dropped off about a mile outside of the town of Automata (they're just trying to avoid the paperwork)
+	- Automata is the gatetown to Mechanus
+	- Pretty difficult to get approval to enter Mechanus (long waiting list). But we might be able to make an appeal to ethos to convince someone to let us through
+	- We've brought along [[Avatus Vitaron|Avatus]] to give him some cultural exposure to something more aligned with lawful good
+- When approaching the city, we're approached by 11x5, whose like with the department of tourism? Gives us a map with the following spots labeled:
+	- 1. The Divine Machine (Inn and Tavern)
+	- 2. Commercial Units 1 & 2 
+		- McGuvol's Stabling, Greywolf's Goods, Mr. Modron's Metalworks, Powder Keg Arms, Gronk's Big Elixirs, Thandol's Smoked Meats, Morone's Many Hands, Dal'Siddal's Tailoring, Little Dweomerheart Books, Bulk's Big Stuff
+	- 3. Portal to Mechanus
+	- 4. Headquarters for the Committee of Actionable Automata Affairs
+	- 5. Headquarters for the Committee of Approval of Automata Affairs
+- We split up into two groups:
+	- [[Twoflower]] + [[Salem]] to fill out approval paperwork to get into Mechanus at the Committee of Approval
+	- [[Scribe]] + [[Vodahmin]] for Avatus's cultural tour
+- Scribe + Vodahmin take Avatus over to the Divine Machine
+	- It's a giant tavern like the size of an entire block
+	- Bartender is a gnome named Torlac
+	- Recommends taking Avatus to the [[Fraternity of Order]]
+		- Enforcement for the natural law of the universe. Group of mortals dedicated to the cosmic order.
+		- Not necessarily aligned with Order. Just dedicated to it.
+	- Says that it might take a while to get approval to enter Axis -- a bit more protective since it's the "center of everything". There's no tooth that directly leads to Axis, so it's also harder to travel there
+- Twoflower + Salem are lead inside the Committee of Approval building to fill out ~paperwork~
+	- They can give us 8 hours of travel time, 16 hours in Axis (about 2 days)
+	- There may be a monetary fine for missing a return appointment
+	- The gate will be open for only about 1 hour, and they'll wait up to 30 minutes before departing without us
+	- If we miss our window, we'll have to find our own way out of Mechanus 
+	- We manage to get approved for passage to Mechanus in about 8 hours. Our transport leaves at midnight.
+- The whole party reconvenes to take Avatus to the Fraternity of Order
+	- We're greeted by Administrator Korrik, who welcomes Avatus into the Fraternity very willingly
+	- We try to loop in one of the Fraternity members on the details of the prophecy ([[Session 50]]), and we're able to set up a meeting with Bureau Chief [[Jaron]]
+		- We provide him with the contact details of [[Motz Potluck]] to get more information about the planar excursions 
+		- **Jaron hands Vodahmin a special coin that represents that we're someone the Fraternity trusts. He asks us to report our findings to their fortress in Mechanus**
+			- Warns us not to betray his trust(?) ok bro?
+- In the few hours before we leave, we do some last minute shopping
+	- At Bulk's Big Stuff, purchase a self-portrait of Bulk for 1 copper (drawn on a 2x3 m sheet of paper)
+	- At Thandol's Smoked Meats, pick up some turkey legs and ribs (for Salem)
+		- Scribe says **she needs a minimum 3500 calories** to maintain her bulk
+- When it's time, we step through the portal and head into Mechanus
+	- As we make our way towards Axis, we come across a large camp (for over 20 people). There's still a fire going, so it seems like it may be still occupied. Weird movements in the surrounding woods.
+	- Twoflower scouts ahead to get a lay of it.
+		- Group appears to be armed and were sent out there? Militarized group? "Nira not worth angering." May be meeting up at a bridge.
+		- Sigil on their shields. Matches the one on Scribe's armor.
+		- When Twoflower relays this information to Scribe, Scribe gets livid at the mention of "Nira"
+			- Nira was a mother-figure to Scribe and the General of the Scribes. 
+			- Scribe wants to lop off Nira's head (very important)
+	- We decide to head over to a different structure to see if we can get some directions
+		- Find an abandoned building occupied by this warforged guy called [[Zaricon]]. A bit odd that's he's so isolated from general society.
+		- Worships Primis, a god of supreme order and mechanical simplicity. Revered by the Modrons. Mostly keeps to himself, doesn't really get involved. More like a force.
+		- We get him to draw a graph of the surrounding area on the back of the Bulk Self-Portrait
+			- More of a graph of connections than a map.
+			- Shows the exit portal, Axis, the Fortress of Disciplined Enlightenment, Regulus, Neumannus, and Everwatch

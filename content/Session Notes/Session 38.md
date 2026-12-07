@@ -16,7 +16,7 @@
 	- Head over to the Edible Menagerie, a part of the bazaar that’s filled with food stalls
 		- Vodahmin gives Scribe a talking down. Tells her to chill the fuck down and to keep a lower profile
 		- Scribe walks off to cool down. 
-		- We start asking around about [[Hyrayr]]’s strange client named [[Khrusaor or Krii Se Ov]]
+		- We start asking around about [[Hyrayr]]’s strange client named [[Chrysaor]]
 			- Seems to be a human man with blonde hair with an imposing presence 
 			- Dressed in grand silver armor, engraved with draconic designs. A well-liked but aloof person. A noble. 
 			- Seems like nobody has really heard about this guy for the past two months
@@ -44,6 +44,6 @@
 		- Says she heard a leshy may be working with a noble named [[Nema Chorshi]] (adds up with previous info). The Chorshis are very much involved in the slave trade, so the Wardens had many encounters with the Chorshis. 
 		- Leshy seemed to be a business partner. Wanted to get involved with a mage named [[Yndri Ysalaa]]. 
 		- Yndri tends to purchase a lot of “stock” from Nema. Does not tend to keep a lot of stock from Nema. 
-	- Asked the Irene about [[Khrusaor or Krii Se Ov]]
+	- Asked the Irene about [[Chrysaor]]
 		- Said she received a vision that told her that her time is limited. To expect the pariah of pariahs. And saw a vision of a dragon.
 		- At that point, we decide to take the conversation private and explain our whole deal to her
